@@ -2,7 +2,7 @@
 
 **Applied AI Engineer & Researcher** · Agent infrastructure at Roam
 Multi-agent systems · agent harnesses · evaluation · weight-space programming
-Bucharest, Romania · [gabi2015a1b1@gmail.com](mailto:gabi2015a1b1@gmail.com) · [Website](https://gabriel-x-1.github.io)
+Bucharest, Romania · [gabi2015a1b1@gmail.com](mailto:gabi2015a1b1@gmail.com) · 
 
 I work on the infrastructure and the science of agentic systems: how to design agent harnesses, how multiple agents divide work and recover from failure, and how to evaluate long-horizon agents honestly. At **Roam** I design and operate the agent harness and SDK behind a production generation platform.
 
