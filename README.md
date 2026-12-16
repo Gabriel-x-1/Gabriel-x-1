@@ -1,15 +1,35 @@
-# Greetings! 👋
+# Gabriel Bilciurescu
 
-I'm Gabriel, a **Software Engineer** and **AI & Full-Stack Developer** with a passion for building intelligent systems and scalable solutions.
+**Applied AI Engineer & Researcher** · Agent infrastructure at Roam
+Multi-agent systems · agent harnesses · evaluation · weight-space programming
+Bucharest, Romania · [gabi2015a1b1@gmail.com](mailto:gabi2015a1b1@gmail.com) · [Website](https://gabriel-x-1.github.io)
 
-### 🛠️ Core Expertise
-- **AI & Automation:** NLP, Multi-Agent Systems, LLM Integration
-- **Full-Stack Development:** React, NestJS, TypeScript, Python, Java, C++
-- **Cloud & DevOps:** Azure, Docker, Kubernetes, Terraform, Linux
+I work on the infrastructure and the science of agentic systems: how to design agent harnesses, how multiple agents divide work and recover from failure, and how to evaluate long-horizon agents honestly. At **Roam** I design and operate the agent harness and SDK behind a production generation platform.
 
-I specialize in creating AI-powered applications, automating complex workflows, and designing robust cloud architectures. I'm always excited to collaborate on innovative projects and explore new technologies.
+## Research
 
+**Weight-space programming** (2026, article in preparation). Four frontier models wrote and read the raw weights of 23 neural networks with no training, verified exactly on every input and compared with gradient descent on identical architectures.
 
-💼 Connect with me on [LinkedIn](https://linkedin.com/Gabi)  
+- 268 of 276 networks correct on the first write (97%), 275 with test feedback
+- Gradient descent never solved 5 of 18 comparable tasks across 10 seeds. The models solved all five
+- Function identified from raw weights in 94% of clean networks, 92% of scrambled ones
+- Writing a program that builds the weights passed 72 of 72 runs, up to 95,952 parameters
 
-Feel free to reach out — I'm always open to discussing tech, opportunities, or potential collaborations! 🤝🚀
+Also interested in how pre-training and mid-training data and recipes shape agentic capability.
+
+## Production AI
+
+| System | Scale |
+|---|---|
+| Government document intelligence (AFM, Romanian subsidy programs) | 10,000+ documents/month, 92% classification accuracy |
+| Clinical speech-to-text with multi-pipeline fallback | 200+ doctors, 95% accuracy |
+| Autonomous support agents (Broadcom, Netwrix, Microsoft partners) | End-to-end ticket resolution, 65% faster response |
+| Enterprise test automation (Netwrix Stealth Audit) | QA cycle time cut by 50% |
+
+## Stack
+
+Python · TypeScript · C++ · Claude Agent SDK · MCP · RAG · Whisper · Azure AI · Redis · FastAPI · Docker · Kubernetes · Terraform
+
+## Education
+
+M.Sc. Artificial Intelligence (in progress) and B.Sc. Computer Science, Politehnica University of Bucharest · Microsoft Certified: Azure AI Engineer Associate · 1st place NASA Space Apps Challenge
